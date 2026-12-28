@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 115">
+  <defs>
+    <pattern id="lines" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(25)">
+      <path d="M0 0V3" stroke="#0b2339" stroke-width="1.4"/>
+    </pattern>
+    <filter id="paper"><feTurbulence baseFrequency=".55" numOctaves="3" stitchTiles="stitch"/></filter>
+  </defs>
+  <rect width="180" height="115" fill="#91b5b6"/>
+  <circle cx="66" cy="43" r="31" fill="#ffe4ad"/>
+  <path d="M0 46Q32 40 71 60T180 45V81H0Z" fill="#56858a"/>
+  <path d="M0 55Q49 77 114 52T180 46V81H0Z" fill="#345967"/>
+  <path d="M151 73Q144 48 161 17M149 52Q133 42 132 28M151 63Q166 51 174 32" fill="none" stroke="#183448" stroke-width="2"/>
+  <path d="M151 40Q146 18 169 8Q168 30 151 40M144 48Q124 46 126 23Q144 24 144 48M163 51Q158 27 180 25Q179 42 163 51" fill="#183448"/>
+  <path d="M0 73Q48 68 180 76V115H0Z" fill="#e8b57e"/>
+  <ellipse cx="92" cy="96" rx="59" ry="9" fill="#183448"/>
+  <g stroke="#122c40" stroke-width="3" fill="#ffe9c4">
+    <ellipse cx="128" cy="69" rx="15" ry="13"/><ellipse cx="128" cy="69" rx="10" ry="8" fill="#527288"/>
+    <path d="M48 56Q52 94 78 96H100Q123 94 127 56Z"/>
+    <ellipse cx="87" cy="56" rx="39" ry="10"/>
+    <ellipse cx="87" cy="58" rx="32" ry="6" fill="#783916" stroke-width="1"/>
+  </g>
+  <path d="M52 61Q55 94 92 94L71 65Z" fill="url(#lines)"/>
+  <path d="M76 42C51 25 99 26 76 9M91 39C79 29 106 24 94 17" fill="none" stroke="#fff7dd" stroke-width="2"/>
+  <rect width="180" height="115" filter="url(#paper)" opacity=".22"/>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 115">
+  <defs>
+    <pattern id="lines" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(25)">
+      <path d="M0 0V3" stroke="#0b2339" stroke-width="1.4"/>
+    </pattern>
+    <filter id="paper"><feTurbulence baseFrequency=".55" numOctaves="3" stitchTiles="stitch"/></filter>
+  </defs>
+  <rect width="180" height="115" fill="#e4b581"/>
+  <circle cx="106" cy="45" r="32" fill="#ffe4ad"/>
+  <path d="M0 63 34 48 55 62 137 38 180 51V115H0Z" fill="#b57150"/>
+  <path d="M0 73 64 55 84 69 180 48V115H0Z" fill="#435864"/>
+  <path d="M0 94Q90 71 180 84V115H0Z" fill="#142d3c"/>
+  <g fill="#fff0cb" stroke="#122336" stroke-width="2" stroke-linejoin="round">
+    <path d="M19 87L38 43 90 53 142 43 161 87Q135 85 90 101 45 85 19 87Z" stroke-width="4"/>
+    <path d="M23 82L38 39Q70 37 90 54 110 37 142 39L157 82Q124 81 90 96 56 81 23 82Z"/>
+    <path d="M28 79L43 33Q72 33 90 54V96Q68 78 28 79ZM152 79L137 33Q108 33 90 54V96Q112 78 152 79Z"/>
+  </g>
+  <g stroke="#875433" fill="none"><path d="M47 43Q63 42 82 55M45 48Q61 47 82 59M43 53Q60 52 82 64M41 58Q59 57 82 69M39 63Q57 62 82 74M37 68Q56 67 82 79M98 55Q115 42 133 43M98 60Q115 47 135 48M98 65Q117 52 137 53M98 70Q119 57 139 58M98 75Q119 62 141 63"/></g>
+  <rect width="180" height="115" filter="url(#paper)" opacity=".22"/>
+</svg>
