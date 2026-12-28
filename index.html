@@ -3,117 +3,130 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="永亮的个人数字花园，记录学习、思考与创造。">
-  <meta name="theme-color" content="#1769e0">
-  <title>永亮的数字花园</title>
-  <link rel="stylesheet" href="styles.css">
+  <meta name="theme-color" content="#091321">
+  <meta name="description" content="永亮的数字花园，记录 AI 实践、知识管理和日常生活。">
+  <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9Ii0yMiAtMjIgNDQgNDQiPjxyZWN0IHg9Ii0yMiIgeT0iLTIyIiB3aWR0aD0iNDQiIGhlaWdodD0iNDQiIHJ4PSI4IiBmaWxsPSIjMDkxMzIxIi8+PHBhdGggZmlsbD0iI2ZmYjA3NSIgZD0iTTAtMjAgMi01IDExLTExIDUtMiAyMCAwIDUgMiAxMSAxMSAyIDUgMCAyMC0yIDUtMTEgMTEtNSAyLTIwIDAtNS0yLTExLTExLTItNVoiLz48L3N2Zz4=">
+  <title>永亮的数字花园 · Orion</title>
+  <style>
+    /* Keep the document readable even if the full stylesheet is unavailable. */
+    @layer fallback {
+      body { margin: 1rem; }
+      .symbols, .sr, .skip:not(:focus) { position: absolute; width: 0; height: 0; overflow: hidden; }
+      canvas { width: 0; height: 0; }
+      .brand { display: flex; align-items: center; gap: .6rem; }
+      .brand svg { color: #a7441b; }
+      .menu-button { display: none; }
+      summary img { display: block; }
+      .copy > span, .copy > strong { display: block; }
+    }
+  </style>
+  <link rel="stylesheet" href="styles.f514ce379c56.css">
+  <script defer src="garden.js"></script>
 </head>
 <body>
-  <header class="site-header">
-    <nav class="nav container" aria-label="主导航">
-      <a class="brand" href="/"><span class="brand-mark">Y</span><span>永亮</span></a>
-      <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="打开导航">☰</button>
-      <div class="nav-links" id="nav-links">
-        <a href="#about">关于</a>
-        <a href="#focus">关注</a>
-        <a href="#projects">项目</a>
-        <a class="github-link" href="https://github.com/jyl0505" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+  <svg class="symbols" width="0" height="0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <path id="star" d="M0-20 2-5 11-11 5-2 20 0 5 2 11 11 2 5 0 20-2 5-11 11-5 2-20 0-5-2-11-11-2-5Z"/>
+      <path id="arrow" d="M4 12h16m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </defs>
+  </svg>
+  <a class="skip" href="#focus">跳至主题索引</a>
+  <div class="night" id="top">
+    <canvas id="sky" width="0" height="0" aria-hidden="true"></canvas>
+    <header class="wrap">
+      <a class="brand" href="#top">
+        <svg width="40" height="40" viewBox="-22 -22 44 44" aria-hidden="true"><circle r="15" fill="none" stroke="currentColor"/><use href="#star"/></svg>
+        永亮的数字花园
+      </a>
+      <nav id="nav-links" aria-label="主导航">
+        <a href="#focus">主题索引</a>
+        <a href="#projects">工具箱</a>
+        <a href="#about">关于我</a>
+        <a class="github" href="https://github.com/jyl0505" rel="noopener noreferrer" target="_blank">GitHub <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </nav>
+      <button class="menu-button" aria-controls="nav-links" aria-expanded="false" aria-label="打开导航"><span></span><span></span></button>
+    </header>
+    <div class="hero wrap">
+      <div class="lead">
+        <p class="eyebrow">ORION’S DIGITAL GARDEN</p>
+        <h1>你好，我是永亮<span>。</span></h1>
+        <p class="intro">一名终身学习者与 IT 实践者。<br>在复杂的世界中，构建极简的个人系统。</p>
+        <a class="explore" href="#focus">探索花园 <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a>
       </div>
-    </nav>
-  </header>
+      <div class="orbits" role="group" aria-label="星轨索引，选择主题筛选下方内容">
+        <canvas id="atlas" width="1280" height="960" style="max-width:100%" aria-hidden="true"></canvas>
+        <a href="#focus" data-orbit="ai">AI 应用</a>
+        <a href="#focus" data-orbit="notes">知识管理</a>
+        <a href="#focus" data-orbit="life">生活兴趣</a>
+      </div>
+    </div>
+  </div>
 
-  <main>
-    <section class="hero" id="about">
-      <div class="container hero-inner">
-        <div class="portrait" aria-hidden="true"><span>YL</span></div>
-        <div class="hero-copy">
-          <p class="hero-kicker">WELCOME TO MY WEBSITE</p>
-          <h1>你好，我是永亮。</h1>
-          <p class="hero-subtitle">一个保持好奇、持续学习和动手创造的人。</p>
+  <main class="wrap">
+    <section id="focus" aria-labelledby="topics">
+      <div class="section-top">
+        <h2 tabindex="-1" id="topics"><svg width="29" height="29" viewBox="-20 -20 40 40" aria-hidden="true"><use href="#star"/></svg>主题索引</h2>
+        <div class="filters" role="group" aria-label="按主题筛选">
+          <button data-filter="all" aria-pressed="true">全部</button>
+          <button data-filter="ai" aria-pressed="false">AI 应用</button>
+          <button data-filter="notes" aria-pressed="false">知识管理</button>
+          <button data-filter="life" aria-pressed="false">生活兴趣</button>
         </div>
       </div>
-    </section>
-
-    <section class="intro container">
-      <div class="intro-title"><span class="section-label">关于这个网站</span><h2>保留自己的声音</h2></div>
-      <div class="intro-copy">
-        <p>欢迎来到我的个人网站。互联网让每个人都能拥有一块属于自己的空间，在这里表达、记录并连接彼此。</p>
-        <p>我把这里当作一间长期使用的数字书房：既陈列完成的作品，也保留思考形成的过程。技术、阅读和创造，是我持续关注的三个方向。</p>
-        <p>这个网站会随着我的学习不断更新。它不追求信息的数量，更希望每一项内容都真实、有用，并经得起再次阅读。</p>
+      <p class="sr" role="status"></p>
+      <div id="entries">
+        <details id="ai">
+          <summary>
+            <img src="practice.svg" alt="" width="150" height="96">
+            <span class="copy"><span class="tag">AI 应用</span><strong>AI 工具与电商运营</strong><span class="summary">我关注新技术如何改变知识工作，以及它在日常工作中能派上什么用场。</span></span>
+            <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg>
+          </summary>
+          <div class="reading">
+            <p>我有英语专业背景，现在是一名 IT 实践者。读英文资料、跟进新技术，是我学习的一部分。我更关心的是，读到的东西能不能用起来。</p>
+            <p>电商运营是我关注的一个具体场景。我喜欢把一件事拆开来看，弄清楚哪些环节适合用 AI 工具，哪些步骤可以简化，再把能重复使用的流程留下来。</p>
+          </div>
+        </details>
+        <details id="notes">
+          <summary>
+            <img src="notes.svg" alt="" width="150" height="96">
+            <span class="copy"><span class="tag">知识管理</span><strong>「零库存」笔记工作流</strong><span class="summary">从随手记下一点灵感，到把零散的想法连起来，我常用三件工具。</span></span>
+            <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg>
+          </summary>
+          <div class="reading">
+            <p>我喜欢「以系统替代目标」这句话。对我来说，知识管理里值得花心思的地方，是让记下来的东西能在下一次思考和行动时用得上。</p>
+            <p>冒出一个想法时，我用得到笔记随手记下来。需要深入思考时，我会在 Logseq 里用双向链接把相关的笔记串在一起。到了具体的项目，Notion 的数据库就是我整理和跟进事情的地方。</p>
+            <a href="#projects">查看我的工具箱 ↓</a>
+          </div>
+        </details>
+        <details id="life">
+          <summary>
+            <img src="life.svg" alt="" width="150" height="96">
+            <span class="copy"><span class="tag">生活兴趣</span><strong>键盘、咖啡与阅读</strong><span class="summary">我喜欢研究不同的敲击手感，也享受冲一杯咖啡、听歌和读书的时光。</span></span>
+            <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg>
+          </summary>
+          <div class="reading">
+            <p>同样是敲下一颗按键，换一种键盘结构，手感就会不同。这种细微的差别，是机械键盘让我着迷的地方。咖啡也是一样，我喜欢自己动手冲煮，慢慢探索。</p>
+            <p>安静下来的时候，我喜欢听 Beyond，也爱读非虚构作品。</p>
+          </div>
+        </details>
       </div>
     </section>
-
-    <section class="focus-section" id="focus">
-      <div class="container">
-      <div class="section-heading">
-        <div><span class="section-label">我所关注的</span><h2>学习与实践</h2></div>
-        <p>这些主题构成了我当前探索世界的主要路径。</p>
-      </div>
-      <div class="timeline">
-        <article class="timeline-item">
-          <span class="timeline-year">现在</span>
-          <div><h3>人工智能与效率工具</h3><p>理解新技术如何改变知识工作，并把合适的工具真正应用到日常生活。</p></div>
-        </article>
-        <article class="timeline-item">
-          <span class="timeline-year">长期</span>
-          <div><h3>阅读与知识管理</h3><p>通过持续阅读、结构化笔记和主动输出，建立可以反复使用的个人知识体系。</p></div>
-        </article>
-        <article class="timeline-item">
-          <span class="timeline-year">始终</span>
-          <div><h3>创造与表达</h3><p>用文字、代码和小项目把模糊想法变成真实存在、可以分享的作品。</p></div>
-        </article>
-      </div>
-      </div>
+    <section id="projects" class="shelf">
+      <h2><svg width="29" height="29" viewBox="-20 -20 40 40" aria-hidden="true"><use href="#star"/></svg>工具箱</h2>
+      <dl>
+        <div><dt>得到笔记</dt><dd>随手记下灵感</dd></div>
+        <div><dt>Logseq</dt><dd>双向链接与深度思考</dd></div>
+        <div><dt>Notion</dt><dd>数据库、项目与个人运营系统</dd></div>
+      </dl>
     </section>
-
-    <section class="garden container" id="projects" aria-labelledby="garden-title">
-      <div class="section-heading">
-        <div><span class="section-label">我的空间</span><h2 id="garden-title">正在建设</h2></div>
-        <p>从项目、笔记与实验中，了解我正在做的事。</p>
-      </div>
-      <div class="cards">
-        <article class="card">
-          <span class="card-number">01</span>
-          <div class="card-icon" aria-hidden="true">⌘</div>
-          <h3>项目</h3><p>把想法做成可以使用的网页、工具与作品。</p><span class="card-link">即将更新 →</span>
-        </article>
-        <article class="card">
-          <span class="card-number">02</span>
-          <div class="card-icon" aria-hidden="true">◎</div>
-          <h3>笔记</h3><p>阅读、学习以及理解重要概念的过程记录。</p><span class="card-link">即将更新 →</span>
-        </article>
-        <article class="card">
-          <span class="card-number">03</span>
-          <div class="card-icon" aria-hidden="true">✦</div>
-          <h3>实验</h3><p>由好奇心驱动的小尝试，以及尚未定型的新方向。</p><span class="card-link">即将更新 →</span>
-        </article>
+    <section id="about" class="shelf">
+      <h2><svg width="29" height="29" viewBox="-20 -20 40 40" aria-hidden="true"><use href="#star"/></svg>关于我</h2>
+      <div>
+        <p>大家好，我是永亮（Orion）。我把这里当作一间长期使用的数字书房，既陈列完成的作品，也保留思考形成的过程。</p>
+        <p>技术、阅读和创造，是我持续关注的三个方向。我希望这里的每一项内容都真实、有用，并经得起再次阅读。</p>
       </div>
     </section>
   </main>
-
-  <footer>
-    <div class="container footer-inner">
-      <div>
-        <strong>永亮的个人网站</strong>
-        <p>保持好奇，持续构建。</p>
-      </div>
-      <p>© <span id="year"></span> Yongliang</p>
-    </div>
-  </footer>
-
-  <script>
-    document.getElementById("year").textContent = new Date().getFullYear();
-    const button = document.querySelector(".menu-button");
-    const links = document.querySelector(".nav-links");
-    button.addEventListener("click", () => {
-      const open = button.getAttribute("aria-expanded") === "true";
-      button.setAttribute("aria-expanded", String(!open));
-      links.classList.toggle("is-open");
-    });
-    links.addEventListener("click", () => {
-      button.setAttribute("aria-expanded", "false");
-      links.classList.remove("is-open");
-    });
-  </script>
+  <footer class="wrap"><span>© <span id="year"></span> Yongliang</span><a href="#top">回到顶部 ↑</a></footer>
 </body>
 </html>

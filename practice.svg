@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 115">
+  <defs>
+    <pattern id="lines" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(25)">
+      <path d="M0 0V3" stroke="#0b2339" stroke-width="1.4"/>
+    </pattern>
+    <filter id="paper"><feTurbulence baseFrequency=".55" numOctaves="3" stitchTiles="stitch"/></filter>
+  </defs>
+  <rect width="180" height="115" fill="#112843"/>
+  <g fill="#ffe4b6"><circle cx="25" cy="28" r="1.5"/><circle cx="120" cy="13" r="1"/><circle cx="49" cy="53" r="1"/><circle cx="126" cy="50" r="1.2"/><circle cx="77" cy="20" r="1.5"/><path d="M46 14l1 7 7 1-7 1-1 7-1-7-7-1 7-1Z"/></g>
+  <circle cx="92" cy="53" r="27" fill="#ffab63"/>
+  <path d="M0 76 45 47 77 73 98 51 108 57 135 30 180 74V115H0Z" fill="#8aa7b5"/>
+  <path d="M0 87 45 47 32 69 49 59 77 73 92 62 110 67 135 30 126 55 136 45 151 62 180 74V115H0Z" fill="#294661"/>
+  <path d="M0 54 40 81 78 64 112 79 143 66 180 47V115H0Z" fill="#091a2d"/>
+  <path d="M0 90Q66 82 180 87V115H0" fill="#53778c"/>
+  <path d="M68 88h49l-31 3 28 2-35 3 28 4-48 5 17-5-15-3 24-3-18-2 12-2Z" fill="#ffc381"/>
+  <path d="M0 76 43 95 36 99 72 115H0ZM180 75 135 98 147 100 111 115H180Z" fill="#0a1d30"/>
+  <rect width="180" height="115" filter="url(#paper)" opacity=".22"/>
+</svg>
