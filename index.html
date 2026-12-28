@@ -7,11 +7,24 @@
   <meta name="description" content="永亮的数字花园，记录 AI 实践、知识管理和日常生活。">
   <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9Ii0yMiAtMjIgNDQgNDQiPjxyZWN0IHg9Ii0yMiIgeT0iLTIyIiB3aWR0aD0iNDQiIGhlaWdodD0iNDQiIHJ4PSI4IiBmaWxsPSIjMDkxMzIxIi8+PHBhdGggZmlsbD0iI2ZmYjA3NSIgZD0iTTAtMjAgMi01IDExLTExIDUtMiAyMCAwIDUgMiAxMSAxMSAyIDUgMCAyMC0yIDUtMTEgMTEtNSAyLTIwIDAtNS0yLTExLTExLTItNVoiLz48L3N2Zz4=">
   <title>永亮的数字花园 · Orion</title>
-  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Keep the document readable even if the full stylesheet is unavailable. */
+    @layer fallback {
+      body { margin: 1rem; }
+      .symbols, .sr, .skip:not(:focus) { position: absolute; width: 0; height: 0; overflow: hidden; }
+      canvas { width: 0; height: 0; }
+      .brand { display: flex; align-items: center; gap: .6rem; }
+      .brand svg { color: #a7441b; }
+      .menu-button { display: none; }
+      summary img { display: block; }
+      .copy > span, .copy > strong { display: block; }
+    }
+  </style>
+  <link rel="stylesheet" href="styles.f514ce379c56.css">
   <script defer src="garden.js"></script>
 </head>
 <body>
-  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <svg class="symbols" width="0" height="0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
     <defs>
       <path id="star" d="M0-20 2-5 11-11 5-2 20 0 5 2 11 11 2 5 0 20-2 5-11 11-5 2-20 0-5-2-11-11-2-5Z"/>
       <path id="arrow" d="M4 12h16m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
@@ -19,17 +32,17 @@
   </svg>
   <a class="skip" href="#focus">跳至主题索引</a>
   <div class="night" id="top">
-    <canvas id="sky" aria-hidden="true"></canvas>
+    <canvas id="sky" width="0" height="0" aria-hidden="true"></canvas>
     <header class="wrap">
       <a class="brand" href="#top">
-        <svg viewBox="-22 -22 44 44" aria-hidden="true"><circle r="15" fill="none" stroke="currentColor"/><use href="#star"/></svg>
+        <svg width="40" height="40" viewBox="-22 -22 44 44" aria-hidden="true"><circle r="15" fill="none" stroke="currentColor"/><use href="#star"/></svg>
         永亮的数字花园
       </a>
       <nav id="nav-links" aria-label="主导航">
         <a href="#focus">主题索引</a>
         <a href="#projects">工具箱</a>
         <a href="#about">关于我</a>
-        <a class="github" href="https://github.com/jyl0505" rel="noopener noreferrer" target="_blank">GitHub <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a>
+        <a class="github" href="https://github.com/jyl0505" rel="noopener noreferrer" target="_blank">GitHub <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a>
       </nav>
       <button class="menu-button" aria-controls="nav-links" aria-expanded="false" aria-label="打开导航"><span></span><span></span></button>
     </header>
@@ -38,10 +51,10 @@
         <p class="eyebrow">ORION’S DIGITAL GARDEN</p>
         <h1>你好，我是永亮<span>。</span></h1>
         <p class="intro">一名终身学习者与 IT 实践者。<br>在复杂的世界中，构建极简的个人系统。</p>
-        <a class="explore" href="#focus">探索花园 <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a>
+        <a class="explore" href="#focus">探索花园 <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a>
       </div>
       <div class="orbits" role="group" aria-label="星轨索引，选择主题筛选下方内容">
-        <canvas id="atlas" width="1280" height="960" aria-hidden="true"></canvas>
+        <canvas id="atlas" width="1280" height="960" style="max-width:100%" aria-hidden="true"></canvas>
         <a href="#focus" data-orbit="ai">AI 应用</a>
         <a href="#focus" data-orbit="notes">知识管理</a>
         <a href="#focus" data-orbit="life">生活兴趣</a>
@@ -52,7 +65,7 @@
   <main class="wrap">
     <section id="focus" aria-labelledby="topics">
       <div class="section-top">
-        <h2 tabindex="-1" id="topics"><svg viewBox="-20 -20 40 40" aria-hidden="true"><use href="#star"/></svg>主题索引</h2>
+        <h2 tabindex="-1" id="topics"><svg width="29" height="29" viewBox="-20 -20 40 40" aria-hidden="true"><use href="#star"/></svg>主题索引</h2>
         <div class="filters" role="group" aria-label="按主题筛选">
           <button data-filter="all" aria-pressed="true">全部</button>
           <button data-filter="ai" aria-pressed="false">AI 应用</button>
@@ -66,7 +79,7 @@
           <summary>
             <img src="practice.svg" alt="" width="150" height="96">
             <span class="copy"><span class="tag">AI 应用</span><strong>AI 工具与电商运营</strong><span class="summary">我关注新技术如何改变知识工作，以及它在日常工作中能派上什么用场。</span></span>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg>
+            <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg>
           </summary>
           <div class="reading">
             <p>我有英语专业背景，现在是一名 IT 实践者。读英文资料、跟进新技术，是我学习的一部分。我更关心的是，读到的东西能不能用起来。</p>
@@ -77,7 +90,7 @@
           <summary>
             <img src="notes.svg" alt="" width="150" height="96">
             <span class="copy"><span class="tag">知识管理</span><strong>「零库存」笔记工作流</strong><span class="summary">从随手记下一点灵感，到把零散的想法连起来，我常用三件工具。</span></span>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg>
+            <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg>
           </summary>
           <div class="reading">
             <p>我喜欢「以系统替代目标」这句话。对我来说，知识管理里值得花心思的地方，是让记下来的东西能在下一次思考和行动时用得上。</p>
@@ -89,7 +102,7 @@
           <summary>
             <img src="life.svg" alt="" width="150" height="96">
             <span class="copy"><span class="tag">生活兴趣</span><strong>键盘、咖啡与阅读</strong><span class="summary">我喜欢研究不同的敲击手感，也享受冲一杯咖啡、听歌和读书的时光。</span></span>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg>
+            <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg>
           </summary>
           <div class="reading">
             <p>同样是敲下一颗按键，换一种键盘结构，手感就会不同。这种细微的差别，是机械键盘让我着迷的地方。咖啡也是一样，我喜欢自己动手冲煮，慢慢探索。</p>
@@ -99,7 +112,7 @@
       </div>
     </section>
     <section id="projects" class="shelf">
-      <h2><svg viewBox="-20 -20 40 40" aria-hidden="true"><use href="#star"/></svg>工具箱</h2>
+      <h2><svg width="29" height="29" viewBox="-20 -20 40 40" aria-hidden="true"><use href="#star"/></svg>工具箱</h2>
       <dl>
         <div><dt>得到笔记</dt><dd>随手记下灵感</dd></div>
         <div><dt>Logseq</dt><dd>双向链接与深度思考</dd></div>
@@ -107,7 +120,7 @@
       </dl>
     </section>
     <section id="about" class="shelf">
-      <h2><svg viewBox="-20 -20 40 40" aria-hidden="true"><use href="#star"/></svg>关于我</h2>
+      <h2><svg width="29" height="29" viewBox="-20 -20 40 40" aria-hidden="true"><use href="#star"/></svg>关于我</h2>
       <div>
         <p>大家好，我是永亮（Orion）。我把这里当作一间长期使用的数字书房，既陈列完成的作品，也保留思考形成的过程。</p>
         <p>技术、阅读和创造，是我持续关注的三个方向。我希望这里的每一项内容都真实、有用，并经得起再次阅读。</p>
