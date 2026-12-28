@@ -3,42 +3,117 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="永亮的个人主页，记录思考、学习与创造。">
-  <meta name="theme-color" content="#f4f1e8">
-  <title>永亮 · 个人主页</title>
+  <meta name="description" content="永亮的个人数字花园，记录学习、思考与创造。">
+  <meta name="theme-color" content="#1769e0">
+  <title>永亮的数字花园</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <main>
-    <nav aria-label="主导航">
-      <a class="brand" href="/" aria-label="返回首页">YL.</a>
-      <a class="nav-link" href="#about">关于我</a>
+  <header class="site-header">
+    <nav class="nav container" aria-label="主导航">
+      <a class="brand" href="/"><span class="brand-mark">Y</span><span>永亮</span></a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="打开导航">☰</button>
+      <div class="nav-links" id="nav-links">
+        <a href="#about">关于</a>
+        <a href="#focus">关注</a>
+        <a href="#projects">项目</a>
+        <a class="github-link" href="https://github.com/jyl0505" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </div>
     </nav>
+  </header>
 
-    <section class="hero">
-      <p class="eyebrow">PERSONAL SPACE · 个人空间</p>
-      <h1>你好，我是<br><span>永亮。</span></h1>
-      <p class="intro">这里是我的数字花园，记录正在学习的事、值得保存的想法，以及持续发生的创造。</p>
-      <a class="button" href="#about">往下看看 <span aria-hidden="true">↓</span></a>
+  <main>
+    <section class="hero" id="about">
+      <div class="container hero-inner">
+        <div class="portrait" aria-hidden="true"><span>YL</span></div>
+        <div class="hero-copy">
+          <p class="hero-kicker">WELCOME TO MY WEBSITE</p>
+          <h1>你好，我是永亮。</h1>
+          <p class="hero-subtitle">一个保持好奇、持续学习和动手创造的人。</p>
+        </div>
+      </div>
     </section>
 
-    <section id="about" class="about">
-      <p class="section-number">01 / ABOUT</p>
-      <div>
-        <h2>保持好奇，<br>持续构建。</h2>
-        <p>我关注技术如何帮助人更好地思考、工作与生活。这个网站正在生长，之后会在这里分享项目、笔记和新发现。</p>
-        <a class="text-link" href="https://github.com/jyl0505" target="_blank" rel="noopener noreferrer">在 GitHub 找到我 ↗</a>
+    <section class="intro container">
+      <div class="intro-title"><span class="section-label">关于这个网站</span><h2>保留自己的声音</h2></div>
+      <div class="intro-copy">
+        <p>欢迎来到我的个人网站。互联网让每个人都能拥有一块属于自己的空间，在这里表达、记录并连接彼此。</p>
+        <p>我把这里当作一间长期使用的数字书房：既陈列完成的作品，也保留思考形成的过程。技术、阅读和创造，是我持续关注的三个方向。</p>
+        <p>这个网站会随着我的学习不断更新。它不追求信息的数量，更希望每一项内容都真实、有用，并经得起再次阅读。</p>
+      </div>
+    </section>
+
+    <section class="focus-section" id="focus">
+      <div class="container">
+      <div class="section-heading">
+        <div><span class="section-label">我所关注的</span><h2>学习与实践</h2></div>
+        <p>这些主题构成了我当前探索世界的主要路径。</p>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item">
+          <span class="timeline-year">现在</span>
+          <div><h3>人工智能与效率工具</h3><p>理解新技术如何改变知识工作，并把合适的工具真正应用到日常生活。</p></div>
+        </article>
+        <article class="timeline-item">
+          <span class="timeline-year">长期</span>
+          <div><h3>阅读与知识管理</h3><p>通过持续阅读、结构化笔记和主动输出，建立可以反复使用的个人知识体系。</p></div>
+        </article>
+        <article class="timeline-item">
+          <span class="timeline-year">始终</span>
+          <div><h3>创造与表达</h3><p>用文字、代码和小项目把模糊想法变成真实存在、可以分享的作品。</p></div>
+        </article>
+      </div>
+      </div>
+    </section>
+
+    <section class="garden container" id="projects" aria-labelledby="garden-title">
+      <div class="section-heading">
+        <div><span class="section-label">我的空间</span><h2 id="garden-title">正在建设</h2></div>
+        <p>从项目、笔记与实验中，了解我正在做的事。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <span class="card-number">01</span>
+          <div class="card-icon" aria-hidden="true">⌘</div>
+          <h3>项目</h3><p>把想法做成可以使用的网页、工具与作品。</p><span class="card-link">即将更新 →</span>
+        </article>
+        <article class="card">
+          <span class="card-number">02</span>
+          <div class="card-icon" aria-hidden="true">◎</div>
+          <h3>笔记</h3><p>阅读、学习以及理解重要概念的过程记录。</p><span class="card-link">即将更新 →</span>
+        </article>
+        <article class="card">
+          <span class="card-number">03</span>
+          <div class="card-icon" aria-hidden="true">✦</div>
+          <h3>实验</h3><p>由好奇心驱动的小尝试，以及尚未定型的新方向。</p><span class="card-link">即将更新 →</span>
+        </article>
       </div>
     </section>
   </main>
 
   <footer>
-    <p>© <span id="year"></span> Yongliang</p>
-    <p>Built with curiosity.</p>
+    <div class="container footer-inner">
+      <div>
+        <strong>永亮的个人网站</strong>
+        <p>保持好奇，持续构建。</p>
+      </div>
+      <p>© <span id="year"></span> Yongliang</p>
+    </div>
   </footer>
 
   <script>
     document.getElementById("year").textContent = new Date().getFullYear();
+    const button = document.querySelector(".menu-button");
+    const links = document.querySelector(".nav-links");
+    button.addEventListener("click", () => {
+      const open = button.getAttribute("aria-expanded") === "true";
+      button.setAttribute("aria-expanded", String(!open));
+      links.classList.toggle("is-open");
+    });
+    links.addEventListener("click", () => {
+      button.setAttribute("aria-expanded", "false");
+      links.classList.remove("is-open");
+    });
   </script>
 </body>
 </html>
